@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AnyAI - Any AI. One chat.</title>
+  <meta name="description" content="AnyAI is a simple platform for free AI options: local chat, open model families, and optional provider keys later.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="AnyAI home">
+      <span class="brand-mark">A</span>
+      <span>AnyAI</span>
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#models">Models</a>
+      <a href="#cost">Cost</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+    <a class="top-action" href="#demo">Try preview</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Free AI options in one place</p>
+        <h1>Any AI. One chat.</h1>
+        <p class="hero-text">A simple Poe-style experience focused on free AI first: local chat, open model families, and one clean interface before any paid provider is added.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#demo">Open chat preview</a>
+          <a class="secondary-button" href="#models">See model plan</a>
+        </div>
+      </div>
+
+      <section class="chat-shell" id="demo" aria-label="AnyAI chat preview">
+        <div class="chat-header">
+          <div>
+            <strong>AnyAI</strong>
+            <span>Local Lite active</span>
+          </div>
+          <button class="model-button" type="button">Local Lite</button>
+        </div>
+
+        <div class="model-strip" aria-label="Available model choices">
+          <button class="model-pill active" type="button">Local Lite</button>
+          <button class="model-pill" type="button">Gemma Mini</button>
+          <button class="model-pill" type="button">Phi Mini</button>
+          <button class="model-pill" type="button">Qwen Mini</button>
+          <button class="model-pill" type="button">Mistral Lite</button>
+        </div>
+
+        <div class="messages">
+          <article class="message assistant">
+            <span>AnyAI</span>
+            <p>Start with free AI choices. Local Lite works first, then open model families can join the same chat interface.</p>
+          </article>
+          <article class="message user">
+            <span>You</span>
+            <p>What free AI models should I start with?</p>
+          </article>
+          <article class="message assistant">
+            <span>Local Lite</span>
+            <p>Start with Local Lite, then add open model families like Gemma, Phi, Qwen, and Mistral. Keep paid APIs optional.</p>
+          </article>
+        </div>
+
+        <form class="composer">
+          <input type="text" value="Ask AnyAI anything" aria-label="Chat message preview">
+          <button type="button" aria-label="Send message">↑</button>
+        </form>
+      </section>
+    </section>
+
+    <section class="section" id="models">
+      <div class="section-heading">
+        <p class="eyebrow">Model plan</p>
+        <h2>One interface, free-first model choices.</h2>
+      </div>
+      <div class="model-grid">
+        <article class="model-card featured">
+          <span class="icon">⌁</span>
+          <h3>Local Lite</h3>
+          <p>Free basic assistant mode for summaries, drafts, and quick planning. No API cost for you.</p>
+          <strong>Free</strong>
+        </article>
+        <article class="model-card">
+          <span class="icon">✦</span>
+          <h3>Gemma Mini</h3>
+          <p>A free/open model path for basic chat, summaries, and on-device experiments.</p>
+          <strong>Free-first</strong>
+        </article>
+        <article class="model-card">
+          <span class="icon">◐</span>
+          <h3>Phi Mini</h3>
+          <p>A small model path for lightweight writing, coding help, and fast local workflows.</p>
+          <strong>Free-first</strong>
+        </article>
+        <article class="model-card">
+          <span class="icon">◇</span>
+          <h3>Qwen Mini</h3>
+          <p>A free/open model path for general chat and multilingual assistant experiments.</p>
+          <strong>Free-first</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-section" id="cost">
+      <div>
+        <p class="eyebrow">Business model</p>
+        <h2>Launch around free AI, not provider bills.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span>01</span>
+          <p>Offer Local Lite for basic chat and app discovery.</p>
+        </div>
+        <div class="step">
+          <span>02</span>
+          <p>Add open model families as local or self-hosted options.</p>
+        </div>
+        <div class="step">
+          <span>03</span>
+          <p>Add optional paid provider keys only after users ask for them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section privacy" id="privacy">
+      <div class="section-heading">
+        <p class="eyebrow">Privacy</p>
+        <h2>No login needed for the first version.</h2>
+        <p>Keep the MVP simple: chat preview, free model education, and no required login. Accounts, sync, and subscriptions can come later.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
